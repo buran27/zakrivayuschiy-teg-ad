@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+  <symbol id="diskette" viewBox="0 0 40 40">
+    <path d="M4 2h28l6 6v30H2V2h2Zm4 4v12h22V6H8Zm2 18v12h20V24H10Zm12-18v9h5V6h-5Zm-8 22h12v8H14v-8Z" fill-rule="evenodd"/>
+  </symbol>
+</svg>
